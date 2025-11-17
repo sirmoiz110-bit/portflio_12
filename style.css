@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #2f2b3a;
+    color: #fff;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 60px;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+header nav a {
+    margin: 0 15px;
+    color: #ddd;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+header .icons {
+    font-size: 20px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 60px;
+    align-items: center;
+}
+
+.left {
+    width: 55%;
+}
+
+.left .small {
+    font-size: 20px;
+    opacity: 0.6;
+}
+
+.left h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.left .desc {
+    margin-top: 15px;
+    opacity: 0.8;
+    width: 85%;
+}
+
+.service-title {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.service-desc {
+    opacity: 0.8;
+    margin: 10px 0 20px;
+    width: 80%;
+}
+
+.social span {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.brand-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.brand-box span {
+    margin-right: 15px;
+    opacity: 0.9;
+}
+
+/* Right */
+.right img {
+    width: 340px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* Services Section */
+.services {
+    padding: 60px;
+    margin-top: 40px;
+}
+
+.services h2 {
+    font-size: 32px;
+}
+
+.services p {
+    opacity: 0.8;
+    width: 70%;
+    margin-top: 10px;
+}
+
+.stats {
+    display: flex;
+    margin: 25px 0;
+}
+
+.stats div {
+    margin-right: 40px;
+    font-size: 18px;
+}
+
+.service-list {
+    margin-top: 20px;
+}
+
+.service-list .item {
+    background: rgba(255,255,255,0.08);
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+.service-list h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+@media(max-width:900px){
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .right img {
+        margin-top: 30px;
+    }
+
+    .services p {
+        width: 100%;
+    }
+}
